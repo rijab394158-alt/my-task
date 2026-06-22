@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRS Tution Academy</title>
+    <style>
+       
+       body{
+       
+        margin: 0;
+        padding: 0;
+        font-family: poppins;
+        background-color:rgb(227, 218, 204);
+        
+       }
+       .wrapper{
+        width: 90%;
+        max-width: 90%;
+        padding: 20px;
+        margin:10px auto;
+        grid-template-rows: 0.1fr 0.2fr 0.1fr 0.1fr;
+        display: grid;
+        row-gap:0px;
+        column-gap: 0;
+        gap: 0;
+        margin-bottom: 0!important;
+        padding-bottom: 0!important;
+       }
+      .divheader{
+              font-size: 15px;
+        padding: 0;
+         background-color:rgb(72, 72, 194);
+         color: black;
+         border: solid 2px#666;
+        margin-top: 0!important;
+        padding-top: 0!important;
+         text-align: center;
+       }
+       #div1, #div2, #div3{
+        border-radius: 30px;
+         width: 7px;;
+         height: 10px;
+          background:#8fb9e5d9;
+       }
+       .columns{
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        margin: 1px 0;
+        border-radius: 30px;
+        row-gap:0;
+        
+       }
+       .column{
+        flex: 1;
+        border: 1px solid #666;
+        margin: 2px;
+        padding: 10px;
+        background:#8fb9e5d9;
+        transition: 0.3s;
+        font-size:0.01 rem;
+        column-gap:1rem;
+        border: solid 2px#021512a8;
+              border-radius: 30px;
+              height: 350px;
+              width: 500px;
+              row-gap: 2rem;
+              
+       }
+       .column:first-child{
+        margin-left: 0;
+      background:#8fb9e5d9;
+       }
+       .column:last-child{
+        margin-left: 0;
+ background:#8fb9e5d9;
+       }
+       @media screen and (max-width: 980px){
+        .columns .column{
+            margin-bottom: 5px;
+            flex-basis: 40%;
+
+        }
+        .columns .column:last-child{
+            margin-bottom: 0;
+            flex-basis: 100%;
+            
+        }
+       .columns .column:nth-last-child(2){
+        margin: 0;
+        flex-basis: 100%;
+       }
+       }
+       @media screen and (max-width: 680px){
+        .columns .column{
+            margin-bottom:0 0 5px 0;
+            flex-basis: 100%;
+        }
+       }
+       .divfooter{
+        font-size: 15px;
+        padding: 0;
+         background-color:rgb(72, 72, 194);
+         color: black;
+         border: solid 2px#666;
+        margin-top: 0!important;
+        padding-top: 0!important;
+         text-align: center;
+       }
+        .ol{
+                 font-size:0.2rem;
+            }
+            nav{
+                display: flex;
+                justify-content: center;
+                background-color: #7ca5d1;
+                padding: 5px;
+            text-emphasis-color:white;
+            border: solid 2px#021512a8;
+            gap: 28px;
+            height: 32px;
+            font-size: 18px;
+            }
+
+    </style>
+</head>
+<body>
+            <div class="divheader">
+            <h1>SRS Tution Academy</h1>
+            </div>
+    <div class="wrapper">
+        <nav>
+    <a href="test.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<br>
+
+            
+            <section class="columns">
+                <div1 class="column">
+                    
+                    <h3>Availible Courses</h3>
+                    <ol class="1">
+                      <li>O Level</li>
+                      <li>A Level</li>
+                      <li>Matric</li>
+                      <li>Intermediate</li>
+                      </ol>
+                    <h3>Subject Links</h3>  
+                    <ol class="1">
+                      <li>Mathematics</li>
+                      <li>Chemistry</li>
+                      <li>Computer Science</li>
+                      <li>Physics</li>
+                      <li>Biology</li>
+                    </ol>
+                </div1>
+                 <div2 class="column">
+                    <h3>Meet Your Teacher</h3><p>
+         Hello!  I’m Rijab Ubaid, your guide for this learning journey. With 10 years of teaching experience and a passion for Computer Science, my goal is to make learning engaging, practical, and inspiring.
+
+I believe in interactive lessons, real-world examples, and creating a supportive environment where every student feels confident to ask questions and explore ideas.</p>
+                </div2>
+                 <div3 class="column">
+        
+                    <h3>Course Overview</h3>
+         
+    <p><b>Programming Fundamentals</b><br>
+    Learn the fundamentals of programming, including syntax, data types, and control structures</p>
+
+    <p><b>Web Development</b><br>
+    Learn the fundamentals of web development, including HTML, CSS, and JavaScript.</p>
+
+    <p><b>Database Management</b><br>
+    Learn the fundamentals of database management, including SQL and data modeling.</p>
+
+</div3>
+</section>
+
+</div>
+
+<div class="divfooter">
+    <p>&copy; 2026 SRS Tution Academy. All rights reserved.</p>
+</div>
+</body>
+</html>

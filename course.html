@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRS Tution Academy</title>
+    <style>
+       
+       body{
+        margin: 0;
+        padding: 0;
+        font-family: poppins;
+        background-color:rgb(227, 218, 204);
+       }
+       .wrapper{
+        width: 90%;
+        max-width: 90%;
+        padding: 20px;
+        margin:10px auto;
+        grid-template-rows: 0.1fr 0.2fr 0.1fr 0.1fr;
+        display: grid;
+        row-gap:0px;
+        column-gap: 0;
+        gap: 0;
+        margin-bottom: 0!important;
+        padding-bottom: 0!important;
+       }
+      .divheader{
+              font-size: 15px;
+        padding: 0;
+         background-color:rgb(72, 72, 194);
+         color: black;
+         border: solid 2px#666;
+        margin-top: 0!important;
+        padding-top: 0!important;
+         text-align: center;
+       }
+       #div1, #div2, #div3{
+        border-radius: 30px;
+         width: 7px;;
+         height: 10px;
+          background:#8fb9e5d9;
+       }
+       .columns{
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        margin: 1px 0;
+        border-radius: 30px;
+        row-gap:0;
+        
+       }
+       .column{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        flex: 1;
+        border: 1px solid #666;
+        margin: 2px;
+        padding: 20px;
+        background:#8fb9e5d9;
+        transition: 0.3s;
+        font-size:0.01 rem;
+        column-gap:1rem;
+        border: solid 2px#021512a8;
+              border-radius: 30px;
+              height: 450px;
+              width: 800px;
+
+              
+       }
+       .column img{
+        width: 500px;
+        height:450px;
+        border-radius: 30px;
+        margin-bottom: 15px;
+        object-fit: cover;
+       }
+       .column:first-child{
+        margin-left: 0;
+      background:#8fb9e5d9;
+       }
+       .column:last-child{
+        margin-left: 0;
+ background:#8fb9e5d9;
+       }
+       @media screen and (max-width: 980px){
+        .columns .column{
+            margin-bottom: 0;
+            flex-basis: 40%;
+
+        }
+        .columns .column:last-child{
+            margin-bottom: 0;
+            flex-basis: 100%;
+            
+        }
+       .columns .column:nth-last-child(2){
+        margin: 0;
+        flex-basis: 100%;
+       }
+       }
+       @media screen and (max-width: 680px){
+        .columns .column{
+            margin-bottom:0;
+            flex-basis: 100%;
+        }
+       }
+       .divfooter{
+        font-size: 15px;
+        padding: 0;
+         background-color:rgb(72, 72, 194);
+         color: black;
+         border: solid 2px#666;
+        margin-top: 0!important;
+        padding-top: 0!important;
+         text-align: center;
+         height: 50px !important;
+       }
+        .ol{
+                 font-size:0.2rem;
+            }
+            nav{
+                display: flex;
+                justify-content: center;
+                background-color: #7ca5d1;
+            text-emphasis-color:white;
+            border: solid 2px#021512a8;
+            gap: 28px;
+            height: 50px;
+            font-size: 18px;
+            }
+.olcontent1,.olcontent2,.olcontent3{
+    font-size: 17px;
+}
+    </style>
+</head>
+<body>
+            <div class="divheader">
+            <h1>SRS Tution Academy</h1>
+            </div>
+    <div class="wrapper">
+        <nav>
+    <a href="test.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+<br>
+            <section class="columns">
+                <div1 class="column">
+        <img src="c:\Users\HP\Downloads\Learning Web Design_ How to Get Started and Not Give Up.jpg" alt="Web Development">
+                    <h3>Web Development Syllabus</h3>
+                    <div class="olcontent1">
+                    <ol><li><b>Internet Basics:</b> Covers the TCP/IP protocol suite, DNS, HTTP/HTTPS protocols, and the interplay between web servers and clients. </li>
+
+<li><b>HTML and CSS:</b> Focuses on the structure and presentation of web pages using HTML and CSS. </li>
+
+<li><b>JavaScript:</b> Introduces the JavaScript programming language and its use in web development. </li>
+<li><b>Node.js and Git:</b> Provides hands-on experience with Node.js for server-side scripting and Git for version control. </li>
+<li><b>Front-End and Back-End Development:</b> Covers front-end frameworks and basic back-end development, including HTML, CSS, and JavaScript. </li>
+<li><b>Full Stack Development:</b> Includes topics like database management, web publishing, web design, and web programming. </li>
+</ol>
+</div>
+                </div1>
+    
+                 <div2 class="column">
+        <img src="c:\Users\HP\Downloads\Master Data Management Solutions.jpg" alt="Database Management">
+                    <h3>Database Management Syllabus</h3>
+                     <ol class="olcontent2">
+                 <li><b>Introduction to Database Systems:</b>Purpose and importance of database systems.
+Overview of data models (relational, hierarchical, network).
+Database system architecture and components.</li>
+                 <li><b>Database Design:</b>Entity-Relationship (ER) model and ER diagrams.
+Enhanced ER model and mapping to relational schema.
+Functional dependencies and normalization (1NF, 2NF, 3NF, BCNF, 4NF, 5NF).</li>
+ <li><b>SQL and Query Processing:</b>
+ <ul><li>Basics of SQL: Data definition and manipulation.</li>
+ <li>Advanced SQL features: Joins, subqueries, and set operations.</li></ul>
+Query optimization and execution plans.</li>
+
+                 <li><b>Transactions and Concurrency Control:</b>Concepts of transactions and ACID properties.
+Schedules, serializability, and concurrency control techniques (e.g., Two-Phase Locking).
+Recovery techniques and handling deadlocks.</li>
+
+                 <li><b>Implementation Techniques:</b>File organization and indexing methods (B-trees, hashing).
+Data storage techniques and data dictionaries.
+Overview of query processing algorithms.</li>
+                </ol>
+                </div2>
+                 <div3 class="column">
+        <img src="c:\Users\HP\Downloads\Master C++ Programming at the Best C++ Institute in Rohini – DICS.jpg" alt="C++ Programming">
+                    <h3>C++ Programming Syllabus</h3>
+                    <div class="olcontent3">
+                    <ol><li>Understand what C++ is and why it is used.
+                   <li>Identify errors and debug your code.</li>
+                <li>Write and run C++ programs.</li>
+                    <li>Use cout to print text and cin for user input.</li>
+                    <li>Create and use variables with different data types.</li>
+                    <li>Use if statements and loops like for and while.</li>
+                    <li>Write functions and use arrays.</li>
+                    <li>Work with C++ strings.</li>
+                    <li>Understand basic object-oriented concepts like classes and objects.</li>                
+                </ol>
+                </div3>
+</section>
+</div>
+
+<div class="divfooter">
+    <p>&copy; 2026 SRS Tution Academy. All rights reserved.</p>
+</div>
+
+</body>
+</html>
